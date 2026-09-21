@@ -1,3 +1,4 @@
+vungle.com, 6ab14dc7c8c1b61c38401469, DIRECT, c107d686becd2d77
 chartboost.com, 69781a209ddb652ddbbaa9e3, DIRECT
 loopme.com, 19425, DIRECT, 6c8d5f95897a5a3b
 sonobi.com, ac6f1a9ded, RESELLER, d1a215d9eb5aee9e
